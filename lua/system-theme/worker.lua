@@ -74,7 +74,7 @@ function M.run(config)
                 if config.hooks ~= nil and config.hooks.dark ~= nil then
                     local _ = pcall(config.hooks.dark)
                 end
-            elseif data == "2" then -- Light theme
+            elseif data == "2" or data == "0" then -- Light theme
                 if config.light_theme ~= nil then
                     vim.cmd("colorscheme " .. config.light_theme)
                 else
