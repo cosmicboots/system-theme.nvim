@@ -9,6 +9,15 @@ Because this plugin depends on [Luarocks](https://luarocks.org/) packages, it's
 recommended to install using [lazy.nvim](https://github.com/folke/lazy.nvim)
 (version 11.x or later):
 
+If your Neovim is not using Lua 5.1, set the Lua version used by lazy.nvim for
+LuaRocks before installing the plugin:
+
+```lua
+vim.g.lazy_rockspec = {
+    lua_version = "5.4", -- Match the Lua version used by your Neovim
+}
+```
+
 ```lua
 {
     "cosmicboots/system-theme.nvim",
